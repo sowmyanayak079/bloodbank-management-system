@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>BloodBank Management System</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <div class="sidebar">
+    <div class="logo">
+      <div class="logo-icon">🩸</div>
+      <div>
+        <div class="logo-name">BloodBank</div>
+        <div class="logo-tag">Management System</div>
+      </div>
+    </div>
+    <div class="nav-sep">Main</div>
+    <div class="nav-item active" onclick="go('dashboard')"><i class="ti ti-layout-dashboard"></i> Dashboard</div>
+    <div class="nav-item" onclick="go('stock')"><i class="ti ti-droplet"></i> Blood Stock</div>
+    <div class="nav-item" onclick="go('donors')"><i class="ti ti-heart"></i> Donors</div>
+    <div class="nav-item" onclick="go('requests')"><i class="ti ti-clipboard-list"></i> Blood Requests</div>
+    <div class="nav-sep">System</div>
+    <div class="nav-item" onclick="go('alerts')">
+      <i class="ti ti-bell"></i> Alerts
+      <span class="nav-badge" id="alert-badge">0</span>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="sidebar-user">
+        <div class="su-av">AD</div>
+        <div>
+          <div class="su-name">Admin</div>
+          <div class="su-role">Superuser</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="main" id="mc">
+    <div class="loading">Loading data from database...</div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
